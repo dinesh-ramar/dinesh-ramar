@@ -8,7 +8,7 @@
 
 👯 Want to collaborate on: React.js frontend projects (banking/fintech domain)
 
-🤝 Looking for guidance on: Advanced TypeScript patterns, NestJS
+🤝 Looking for guidance on: Advanced TypeScript patterns, NextJS
 
 🌱 Currently learning: NextJS, PostgreSQL
 
